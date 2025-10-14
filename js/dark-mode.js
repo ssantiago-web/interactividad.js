@@ -1,14 +1,15 @@
 const toggleThemeBtn = document.getElementById('toggle-theme-btn');
-const colorPicker = document.getElementById('colorPicker');
+const colorPicker = document.getElementById('color-picker');
+const backgroundPicker = document.getElementById('background-picker');
 
-toggleThemeBtn.addEventListener('click', function () {
-  document.body.classList.toggle('dark');
+toggleThemeBtn.addEventListener('click',function (){
+document.body.classList.toggle('dark-mode'); 
+
+})
+colorPicker.addEventListener('change', function() {
+    document.body.style.color = colorPicker.value;
 });
 
-// Cambia el fondo con el color elegido
-colorPicker.addEventListener('input', function () {
-  document.body.style.backgroundColor = this.value;
-});
-colorPicker.addEventListener('change', function () {
-  document.body.style.backgroundColor = this.value;
+backgroundPicker.addEventListener('change', function() {
+    document.body.style.backgroundColor = backgroundPicker.value;
 });
