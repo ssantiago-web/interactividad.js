@@ -1,3 +1,5 @@
+
+
 :root{
 --dark: #212121;
 --light: #f0f0f0;
@@ -12,3 +14,33 @@ body.dark{
     background-color: var(--dark);
     color: var(--light);
 }
+
+section#attract {
+}
+
+main {
+    align-items: center;
+}
+
+button{
+    background-color: var(--dark);
+    color: var(--dark);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    min-width: 40px;
+    max-width: 40px;
+    border-radius: 50%;
+    font-size: 34px;
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+
+button:hover{
+    background: var(--light);
+    color: black;
+    border-radius: 0;
+}    
